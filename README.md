@@ -27,6 +27,7 @@ PyTorch for deep learning
 PEFT + QLoRA for efficient fine-tuning
 
 📂 Dataset
+
 We use the Disease-Symptom Prediction dataset from Kaggle:
 https://www.kaggle.com/datasets/karthikudyawar/disease-symptom-prediction/data
 
@@ -41,28 +42,35 @@ https://www.kaggle.com/datasets/karthikudyawar/disease-symptom-prediction/data
 └── /results              # Fine-tuned model outputs
 
 ⚡ GPU Setup (Kaggle)
+
 Go to Runtime → Change runtime type → GPU.
 Ensure GPU quota (30 hours/week) is monitored to avoid hitting limits.
 Follow these GPU setup instructions
 
 🔑 Key Milestones
+
 Milestone 1: Data preprocessing
+
 - Clean and transform symptom datasets
 - Remove duplicates, reshape into usable format
 
 Milestone 2: Rule-Based Chatbot
+
 - TF-IDF vectorization + cosine similarity
 - Matches user input to known diseases
 
 Milestone 3: RAG with Embeddings
+
 - Generate embeddings with SentenceTransformers
 - Retrieve context + generate answers using Llama-2
 
 Milestone 4: Fine-Tuning LLMs
+
 - QLoRA + PEFT applied to Llama-2
 - Domain-specific adaptation with disease-symptom dataset
 
 📚 Concepts Covered
+
 LLMs (Llama-2, BioMistral)
 Embeddings & Semantic Search
 RAG (Retrieval-Augmented Generation)
@@ -71,5 +79,6 @@ Fine-Tuning with QLoRA & LoRA
 Quantization & Parameter-Efficient Training
 
 👩‍💻 Author
+
 Hang Tran
 NorthEaset Big Data Innovation Hub https://nebigdatahub.org/
