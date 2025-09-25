@@ -5,26 +5,31 @@ Disclaimer: This chatbot is for educational purposes only and is not a substitut
 📌 Project Overview
 
 This project demonstrates how to build a medical chatbot using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and fine-tuning techniques.
+
 The chatbot helps users by suggesting possible conditions based on symptom inputs, while reinforcing that its outputs are not medical diagnoses.
+
 The work is structured in multiple milestones, beginning from rule-based approaches and gradually evolving to embedding-based retrieval and fine-tuned LLMs.
 
 🚀 Features
 
 Data Preprocessing: Transform raw disease-symptom datasets into clean, model-ready format.
+
 Rule-Based Chatbot (TF-IDF + Cosine Similarity): A baseline system for matching symptoms to diseases.
+
 RAG + Embeddings: Uses SentenceTransformers with Llama-2 to retrieve and generate more accurate responses.
+
 Fine-Tuning with QLoRA: Applies quantization + LoRA for efficient training of Llama-2 on limited GPU resources.
+
 Medical-Specific LLMs: Includes testing with BioMistral for domain alignment.
 
 🛠 Tech Stack
 
-Python
-Pandas for data processing
-scikit-learn for TF-IDF + similarity
-SentenceTransformers for embeddings
-Hugging Face Transformers for LLMs
-PyTorch for deep learning
-PEFT + QLoRA for efficient fine-tuning
+- Python (Pandas for data processing)
+- scikit-learn for TF-IDF + similarity
+- SentenceTransformers for embeddings
+- Hugging Face Transformers for LLMs
+- PyTorch for deep learning
+- PEFT + QLoRA for efficient fine-tuning
 
 📂 Dataset
 
@@ -72,13 +77,19 @@ Milestone 4: Fine-Tuning LLMs
 📚 Concepts Covered
 
 LLMs (Llama-2, BioMistral)
+
 Embeddings & Semantic Search
+
 RAG (Retrieval-Augmented Generation)
+
 TF-IDF & Cosine Similarity
+
 Fine-Tuning with QLoRA & LoRA
+
 Quantization & Parameter-Efficient Training
 
 👩‍💻 Author
 
 Hang Tran
+
 NorthEaset Big Data Innovation Hub https://nebigdatahub.org/
